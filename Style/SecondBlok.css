@@ -1,0 +1,123 @@
+.secondGroupContainers{
+    width: 100%;
+    max-width: 1401px;
+    height: 572px;
+    border-radius: 12px;
+    border: 1px;
+    background-color: #3c3c3c;
+    position:relative;
+    box-sizing: border-box;
+    top: 102px;
+    margin: 0px;
+    padding: 0px 0px 147px 0px;
+
+}
+
+.gameCardFont{
+    font-size: 32px;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+    top: 27px;
+    left: 33px;
+}
+
+.left-arrow{
+    width: 40px;
+    height: 36px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: #232323;
+    margin: 0px 0px 0px 0px;
+    position: relative;
+    box-sizing: border-box;
+    top: 20px;
+    left:1263px;
+    right: 96px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.right-arrow{
+    width: 40px;
+    height: 36px;
+    border-radius: 8px;
+    border: 1px;
+    background-color: #232323;
+    margin: 0px 0px 0px 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    position: relative;
+    top: -16px;
+    left: 1308px;
+    right: 53px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.allWhiteCont{
+    width: 1401px;
+    height: 373px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-sizing: border-box;
+    position: relative;
+    margin: 0px;
+    padding: 0px 57px 0px 56px;
+
+    top: 42px;
+    left: 4px;
+    right: 0px;
+    bottom: 48px;
+}
+
+.whiteCont1{
+    width: 305px;
+    height: 373px;
+    border-radius: 12px;
+    border: 1px;
+    background-color: #d9d9d9;
+    margin: 0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+.whiteCont2{
+    width: 305px;
+    height: 373px;
+    border-radius: 12px;
+    border: 1px;
+    background-color: #d9d9d9;
+    margin: 0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+.whiteCont3{
+    width: 305px;
+    height: 373px;
+    border-radius: 12px;
+    border: 1px;
+    background-color: #d9d9d9;
+    margin: 0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.whiteCont4{
+    width: 305px;
+    height: 373px;
+    border-radius: 12px;
+    border: 1px;
+    background-color: #d9d9d9;
+    margin: 0 ;
+    padding: 0;
+    box-sizing: border-box;
+}

@@ -1,0 +1,143 @@
+.firstGroupContainers{
+    width: 100%;
+    max-width: 1400px;
+
+    height: 642px;
+    position: relative;
+    border-radius: 12px;
+    border: 1px;
+
+    background-color: #3c3c3c;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+
+    box-sizing: border-box;
+    padding: 0px;
+    margin:0px auto 0 auto;
+    top: 46px;
+    gap: 0px;
+}
+.leftBigImgCont{
+    width: 100%;
+    max-width: 458px;
+    min-width: 458px;
+    height: 597px;
+    border-radius: 12px;
+    border: 1px;
+    background-color: white;
+    grid-column:1/2;
+    grid-row:1/2;
+    margin:26px 0px 26px 22px;
+    box-sizing: border-box;
+    position: relative;
+
+}
+
+.leftBigImgCont img {
+    width: 100%;
+    height: auto;
+    object-fit:cover ;
+    display: block;
+}
+.upHeadCont{
+    grid-template-columns: 1fr;
+    width: 100%;
+    max-width: 843px;
+    min-width: 0;
+    height: 90px;
+    border-radius: 12px;
+    border: 1px;
+    background-color: #8E8E8E;
+    grid-column:2/2;
+    grid-row:1/2;
+    padding:0px 0px 0px 0px ;
+    margin: 26px 0px 26px 22px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-sizing: border-box;
+    position: relative;
+    right: 22px;
+    
+}
+
+.upHeadFont{
+    font-size: 24px;
+    font-weight: 700;
+    font-family: 'Kanit';
+    letter-spacing: 1px;
+    color:white;
+}
+
+.middleCont{
+    width: 100%;
+    max-width: 842px;
+    height: 271px;
+    border-radius: 12px;
+    border: 1px;
+    background-color: #6c6969;
+    grid-column:2/2;
+    grid-row:1/2;
+    margin: 136px 22px 116px 22px;
+    padding-left: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-sizing: border-box;
+    position: relative;
+    right: 22px;
+}
+
+.middleContFont{
+    font-size: 16px;
+    color:white;
+    font-weight: 700;
+    box-sizing: border-box;
+    font-family: 'Kanit';
+    letter-spacing: 1px;
+
+}
+
+.downRightCont1{
+    width: 100%;
+    max-width: 256.6px;
+    height: 190px;
+    border-radius: 12px;
+    border: 0px;
+    background-color: red;
+    grid-column:2/2;
+    grid-row:1/2;
+    margin: 434px 0px 0px 22px;
+    box-sizing: border-box;
+    position: relative;
+    right: 22px;
+}
+.downRightCont2{
+    width: 100%;
+    max-width: 256.6px;
+    height: 190px;
+    border-radius: 12px;
+    border: 0px;
+    background-color: red;
+    grid-column:2/3;
+    grid-row:1/2;
+    margin: 434px 0px 0px 312px;
+    box-sizing: border-box;
+    position: relative;
+    right: 22px;
+}
+.downRightCont3{
+    width: 100%;
+    max-width: 256.6px;
+    height: 190px;
+    border-radius: 12px;
+    border: 0px;
+    background-color: red;
+    grid-column:2/3;
+    grid-row:1/2;
+    margin: 434px 0px 0px 612px;
+    box-sizing: border-box;
+    position: relative;
+    right: 32px;
+}
